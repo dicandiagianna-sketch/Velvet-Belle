@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Belle | Feminine, Sophisticated & Powerful</title>
+    <!-- Google Fonts for Luxury Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Transparent Glassmorphic Navigation Bar -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="#" class="logo">Velvet Belle<span class="gold-dot">.</span></a>
+            </div>
+            
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#value-prop" class="nav-link">Essence</a></li>
+                    <li><a href="#behind-scenes" class="nav-link">Behind The Scenes</a></li>
+                    <li><a href="#social-proof" class="nav-link">Reviews</a></li>
+                    <li><a href="#moodboard" class="nav-link">Moodboard</a></li>
+                    <li><a href="#register" class="btn btn-nav">Join Circle</a></li>
+                </ul>
+            </nav>
+
+            <div class="search-area">
+                <div class="search-box">
+                    <input type="text" id="product-search" placeholder="Search our collections..." class="search-input">
+                    <button class="search-btn" aria-label="Search">
+                        <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                    </button>
+                    <!-- Search Results Dropdown -->
+                    <div class="search-dropdown" id="search-results">
+                        <div class="search-dropdown-header">Suggested Products</div>
+                        <a href="#product-1" class="search-result-item">
+                            <span class="item-title">Aura Velvet Blazer</span>
+                            <span class="item-category">Clothing</span>
+                        </a>
+                        <a href="#product-2" class="search-result-item">
+                            <span class="item-title">Belle Crimson Handbag</span>
+                            <span class="item-category">Accessories</span>
+                        </a>
+                        <a href="#product-3" class="search-result-item">
+                            <span class="item-title">Sovereign Rose Gown</span>
+                            <span class="item-category">Dresses</span>
+                        </a>
+                        <div class="search-dropdown-footer">Press Enter to view all results</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 1) Hero Section with Video Background -->
+    <section id="hero" class="hero-section">
+        <div class="video-container">
+            <!-- Pexels high-fashion visual loop (elegant, moody, feminine & confident tone) -->
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c054ba208413902c112ae1a19d9e38a5&profile_id=139&oauth2_token_id=57447761" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <h2 class="hero-subtitle">The Spirit of Feminine Strength</h2>
+            <h1 class="hero-title">Powerful. Confident.<br><span class="gold-text italic">Sophisticated.</span></h1>
+            <p class="hero-description">Velvet Belle inspires women to embrace their inner strength, command presence, and wear their confidence like the finest velvet.</p>
+            <div class="hero-buttons">
+                <a href="#value-prop" class="btn btn-primary">Discover the Vibe</a>
+                <a href="#register" class="btn btn-secondary">Join The Circle</a>
+            </div>
+        </div>
+
+        <!-- Animated Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="arrow"></span>
+        </div>
+    </section>
+
+    <!-- 2) Value Proposition and Features / Behind the Scenes -->
+    <section id="value-prop" class="value-prop-section">
+        <div class="section-container">
+            <div class="value-grid">
+                <!-- Value Prop Content (Why Velvet Belle is different) -->
+                <div class="value-content scroll-reveal">
+                    <div class="label">Our Essence</div>
+                    <h2 class="section-title">Designed to Empower</h2>
+                    <p class="section-lead">At Velvet Belle, we believe that garments and accessories are armor. We blend high-fashion sophistication with bold, powerful designs to ignite the confidence inherent in every woman.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Sensory Crimson Velvet</h3>
+                                <p>We source premium velvet that drapes perfectly and catches light beautifully, representing depth, warmth, and luxury.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Confident Silhouette Tailoring</h3>
+                                <p>Structured cuts and sharp details designed to flatter the female form and project an aura of effortless authority.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                            </div>
+                            <div class="feature-text">
+                                <h3>Artisanal Integrity</h3>
+                                <p>Slow, deliberate craftsmanship over mass production. Every seam and gold rivet tells a story of dedicated precision.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Behind the Scenes Gallery Grid -->
+                <div id="behind-scenes" class="bts-gallery scroll-reveal">
+                    <div class="label text-center">Behind the Scenes</div>
+                    <h2 class="section-title text-center">From Concept to Launch</h2>
+                    <p class="section-desc text-center">Peek into the creative heart of our atelier. Every product journeys through intense design stages to reach perfection.</p>
+                    
+                    <div class="bts-grid">
+                        <!-- Step 1: Idea/Sketch -->
+                        <div class="bts-card">
+                            <div class="bts-img-wrapper">
+                                <img src="assets/sketch.png" alt="Concept Sketch Phase" class="bts-img">
+                                <div class="bts-badge">Step 1</div>
+                            </div>
+                            <div class="bts-info">
+                                <h4>The Creative Spark</h4>
+                                <p>Our journey begins with artistic pencil strokes and watercolor renders, capturing the initial vision of power and fluid elegance.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Prototype/Material -->
+                        <div class="bts-card">
+                            <div class="bts-img-wrapper">
+                                <img src="assets/prototype.png" alt="Material Selection and Prototype" class="bts-img">
+                                <div class="bts-badge">Step 2</div>
+                            </div>
+                            <div class="bts-info">
+                                <h4>Meticulous Prototype</h4>
+                                <p>We drape fine velvet over forms, refining measurements, stitching prototypes, and matching hardware accents to guarantee luxury.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Final Launch Product -->
+                        <div class="bts-card">
+                            <div class="bts-img-wrapper">
+                                <img src="assets/product.png" alt="Final Velvet Handbag ready for launch" class="bts-img">
+                                <div class="bts-badge">Step 3</div>
+                            </div>
+                            <div class="bts-info">
+                                <h4>The Final Masterpiece</h4>
+                                <p>Handcrafted accessories finished to perfection. A sophisticated blend of rich crimson velvet and heavy gold accents.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3) Social Proof and Moodboard Section -->
+    <section id="social-proof" class="social-proof-section">
+        <div class="section-container">
+            <div class="label text-center">Trust & Inspiration</div>
+            <h2 class="section-title text-center">Loved by Powerful Women</h2>
+            <p class="section-desc text-center">Hear from real women who carry Velvet Belle, and immerse yourself in the mood and inspiration that drives our collections.</p>
+
+            <!-- Testimonials Grid -->
+            <div class="reviews-grid scroll-reveal">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "The moment I slung the Belle Crimson handbag over my shoulder, I felt an instant boost in my posture. It's not just a bag; it's a silent declaration of power and refinement."
+                    </blockquote>
+                    <div class="review-author">
+                        <div class="author-avatar avatar-1"></div>
+                        <div class="author-info">
+                            <cite class="author-name">Genevieve Vance</cite>
+                            <span class="author-title">Executive Director</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "Finding pieces that represent both sophisticated femininity and unapologetic strength is tough. Velvet Belle nails this duality perfectly. The velvet feels incredibly premium."
+                    </blockquote>
+                    <div class="review-author">
+                        <div class="author-avatar avatar-2"></div>
+                        <div class="author-info">
+                            <cite class="author-name">Adriana Rossi</cite>
+                            <span class="author-title">Creative Lead</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="rating">
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                        <span class="star">&#9733;</span>
+                    </div>
+                    <blockquote class="review-text">
+                        "Excellent craftsmanship. You can instantly feel the slow-fashion quality. It commands respect in the boardroom and adds pure elegance to an evening look. I love it."
+                    </blockquote>
+                    <div class="review-author">
+                        <div class="author-avatar avatar-3"></div>
+                        <div class="author-info">
+                            <cite class="author-name">Victoria Sterling</cite>
+                            <span class="author-title">Entrepreneur</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Moodboard Showcase -->
+            <div id="moodboard" class="moodboard-showcase scroll-reveal">
+                <div class="label text-center">Brand Moodboard</div>
+                <h3 class="moodboard-title text-center">Visually Defining Our Vibe</h3>
+                
+                <div class="moodboard-grid">
+                    <!-- Column 1: Generated Vibe Image -->
+                    <div class="moodboard-item moodboard-large">
+                        <img src="assets/moodboard_vibe.png" alt="Velvet Belle Vibe Inspiration - Confident Woman" class="mood-img">
+                        <div class="mood-overlay">
+                            <span>Strong & Unapologetic</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Rich Burgundy Swatch with Quote -->
+                    <div class="moodboard-item moodboard-color-burgundy">
+                        <div class="mood-text-content">
+                            <span class="mood-quote">"Strength is not silent. It wears velvet and commands attention."</span>
+                            <span class="mood-swatch-label">Color Swatch: Crimson Velvet</span>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Detail image placeholder styled with CSS -->
+                    <div class="moodboard-item moodboard-gold-detail">
+                        <div class="mood-gold-glow"></div>
+                        <div class="mood-text-content">
+                            <h4 class="mood-italic-term">Sophistication</h4>
+                            <p>Hand-brushed gold hardware accents that symbolize luxury and detail-oriented craftsmanship.</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Text Block about Women Empowerment -->
+                    <div class="moodboard-item moodboard-text-card">
+                        <div class="mood-text-content">
+                            <h3>Inspiring Confidence</h3>
+                            <p>We believe that when a woman feels beautiful, sophisticated, and comfortable in her armor, she becomes unstoppable in her goals.</p>
+                            <span class="mood-brand-signature">Velvet Belle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4) Registration and Closing Section -->
+    <section id="register" class="register-section">
+        <div class="register-container scroll-reveal">
+            <div class="register-content">
+                <div class="label">Exclusive Invitation</div>
+                <h2 class="register-title">Join The Velvet Circle</h2>
+                <p class="register-text">Subscribe to receive early access to new collections, exclusive VIP benefits, and updates on our latest limited-edition launches.</p>
+                
+                <form id="circle-form" class="register-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="text" id="user-name" name="name" required class="form-input" placeholder=" ">
+                            <label for="user-name" class="form-label">Your Name</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="user-email" name="email" required class="form-input" placeholder=" ">
+                            <label for="user-email" class="form-label">Email Address</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-submit">
+                        <span class="btn-text">Request Access</span>
+                        <svg class="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal Dialog for Registration -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="success-modal">
+            <button class="modal-close" id="close-modal" aria-label="Close dialog">&times;</button>
+            <div class="success-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+            </div>
+            <h3>Welcome to The Circle</h3>
+            <p>Thank you for registering, <span id="registered-name" class="highlight-name"></span>. You are now part of our premium community.</p>
+            <div class="promo-box">
+                <span class="promo-title">YOUR WELCOME EXCLUSIVE</span>
+                <span class="promo-code">VELVETVIP15</span>
+                <span class="promo-desc">Enjoy 15% off your first luxury order.</span>
+            </div>
+            <button class="btn btn-primary" id="modal-ok-btn">Enter Atelier</button>
+        </div>
+    </div>
+
+    <!-- Page Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <a href="#" class="logo">Velvet Belle<span class="gold-dot">.</span></a>
+                <p class="footer-tagline">Feminine power, sophisticated expression.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>Collections</h4>
+                    <ul>
+                        <li><a href="#">The Crimson Collection</a></li>
+                        <li><a href="#">Signature Velvet Bags</a></li>
+                        <li><a href="#">Atelier Blazers</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h4>Atelier</h4>
+                    <ul>
+                        <li><a href="#behind-scenes">Behind the Scenes</a></li>
+                        <li><a href="#value-prop">Our Vision</a></li>
+                        <li><a href="#moodboard">The Moodboard</a></li>
+                    </ul>
+                </div>
+                <div class="link-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Returns & Shipping</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Velvet Belle Atelier. All rights reserved. Design crafted for powerful women.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
